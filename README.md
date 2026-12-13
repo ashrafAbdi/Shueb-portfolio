@@ -1,48 +1,65 @@
-# Ashraf Abdi | Developer Portfolio
+# Shueb Abdirizak | Software Developer
 
-A professional full-stack developer portfolio built with React,
-Node.js, Express, and MongoDB.
+Professional developer portfolio for **Shueb Abdirizak**.
 
 ## Developer
 
-Ashraf Abdi
+Shueb Abdirizak  
+Software Developer / Frontend Developer
 
-## Technology Stack
+## Technology stack
 
 ### Frontend
 - React 19
 - TypeScript
 - Vite
-- Tailwind CSS
+- Tailwind CSS v4
 - shadcn/ui
-- Zustand
-- TanStack Query
 
-### Backend
+### Planned backend
 - Node.js
 - Express
 - TypeScript
-
-### Database
 - MongoDB Atlas
 
-### Testing
+### Planned testing and delivery
 - Vitest
 - Playwright
 - Supertest
+- AWS EC2, Nginx, PM2, GoDaddy domain
 
-### Deployment
-- AWS EC2
-- Nginx
-- PM2
-- GoDaddy Domain
+## Project structure
 
-## Project Structure
+- `client/` — public portfolio frontend
+- `server/` — future Express API (not started)
+- `docs/` — architecture and requirements
 
-- client/ — Frontend application
-- server/ — Backend API
-- docs/ — Project documentation
+## Local development
 
-## Project Status
+```bash
+cd client
+npm install
+npm run dev
+```
 
-Sprint 1 — Project foundation.
+Optional contact API base URL:
+
+```bash
+# client/.env.local
+VITE_API_URL=http://localhost:5000
+```
+
+Without `VITE_API_URL`, the contact form validates input and reports that the backend is not connected instead of faking a successful send.
+
+## Current status
+
+Feature branch `feature/PORT-004-design-system-layout` delivers the public single-page portfolio:
+
+- Home / Hero
+- About
+- Skills
+- Projects (placeholder cards ready for real work)
+- Experience
+- Education
+- Contact
+- Footer
